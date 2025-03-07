@@ -81,3 +81,5 @@ An adjustable window size and full-screen mode seem to be clear as well.
 
 ### **Total: 36 Points**  
 These effects should already be enough for a basic game and possibly we will expand our effects list. But for now, we want to keep our eyes on the prize and focus on what we need to implement so that we can spend as much energy as possible on making the game look and feel good, without having
+
+
